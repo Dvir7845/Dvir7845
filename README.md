@@ -1,38 +1,52 @@
-Hi, I'm Dvir Yarden
+# Hi, I'm Dvir Yarden
 
-Computer Science B.Sc. student at The Open University of Israel, awaiting final grades.
-Current GPA: 87/100
+**B.Sc. in Computer Science** graduate from The Open University of Israel.  
+**GPA:** 87/100
 
-I'm seeking my first software development role, with a focus on backend development. My academic projects include client–server applications, encrypted file transfer, and Android development.
+I'm seeking my first software development role, with a focus on **backend development**. My work spans REST APIs, database design and migrations, authentication and authorization, encrypted networking protocols, and client–server applications.
 
-Languages
+## Skills
 
-Python · C++ · Java
+- **Languages:** Java · Python · C++ · SQL
+- **Backend & Tools:** Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · Flyway · Docker · GitHub Actions · OpenAPI / Swagger
 
-Featured Projects
+---
 
-### [Android Auction Application](https://github.com/Dvir7845/bid2)
+## Featured Projects
 
-An auction application developed in Java as part of a two-person team.
+### [Family Home – Shared Household Management Platform](https://github.com/Dvir7845/family_web)
+[Live Demo](https://family-home-demo.onrender.com) · [Swagger UI](https://family-home-demo.onrender.com/swagger-ui.html)
 
-Built client and server components.
+A full-featured backend-focused web application for managing household tasks, shopping lists, family events, members, and vehicle bookings.
 
-Used Firebase for backend services and data storage.
+- Designed a layered REST API with Java 25 and Spring Boot, returning DTO records and RFC `ProblemDetail` error responses.
+- Implemented session-based authentication, CSRF protection, role/flag-based authorization (`@PreAuthorize`), post-commit session invalidation, and per-username login rate limiting.
+- Managed PostgreSQL schema evolution with Flyway migrations (`ddl-auto=validate`), database-level concurrency protection against vehicle double-booking, indexes, and batch fetching to prevent N+1 queries.
+- Automated verification with unit, MockMvc, security, and PostgreSQL Testcontainers integration tests, Spotless formatting checks, JaCoCo coverage, Docker, and GitHub Actions CI.
 
-Technologies: Java, Android, Firebase
+**Technologies:** Java 25, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, Flyway, Docker, Testcontainers, OpenAPI
 
 ### [Encrypted File Transfer System](https://github.com/Dvir7845/encrypted-file-transfer)
 
 An individual project implementing a C++ client and a Python server for encrypted file transfer.
 
-Implemented socket communication and a custom messaging protocol.
+- Implemented socket communication and a custom binary messaging protocol.
+- Integrated encryption, file integrity verification, and retry handling.
+- Used an SQL database to persist client and file metadata.
 
-Integrated encryption, file integrity verification, and retry handling.
+**Technologies:** C++, Python, SQL, Sockets
 
-Used an SQL database to persist client and file metadata.
+### [Android Auction Application](https://github.com/Dvir7845/bid2)
 
-Technologies: C++, Python, SQL, Sockets
+An auction application developed in Java as part of a two-person team.
 
-Contact
+- Built client and server components.
+- Used Firebase for backend services and data storage.
 
-Email dviryarden@gmail.com
+**Technologies:** Java, Android, Firebase
+
+---
+
+## Contact
+
+- **Email:** [dviryarden@gmail.com](mailto:dviryarden@gmail.com)
