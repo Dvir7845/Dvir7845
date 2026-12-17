@@ -8,7 +8,7 @@ I'm seeking my first software development role, with a focus on **backend develo
 ## Skills
 
 - **Languages:** Java · Python · C++ · SQL
-- **Backend & Tools:** Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · Flyway · Docker · GitHub Actions · OpenAPI / Swagger
+- **Backend & Tools:** Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · Docker · GitHub Actions · 
 
 ---
 
